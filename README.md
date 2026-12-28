@@ -18,6 +18,20 @@ I'm **Adrees**, an MCA student from Jammu & Kashmir, India. I work with Python a
 
 [Download the offline demo](https://github.com/adrees07/Ai-readniess-tracker-/raw/refs/heads/main/docs/index.html) · [Explore the source](https://github.com/adrees07/Ai-readniess-tracker-) · [Run it locally](https://github.com/adrees07/Ai-readniess-tracker-#run-the-full-app-locally)
 
+## Certifications & achievements
+
+**Artificial Intelligence Internship — Internship Studio**  
+September 21 – December 25, 2026
+
+Completed a three-month internship and training program in Artificial Intelligence.
+
+| Internship certificate | Training certificate |
+| :---: | :---: |
+| [<img src="assets/certificates/ai-internship.jpg" width="440" alt="Artificial Intelligence Internship certificate awarded to Adrees Tak">](assets/certificates/ai-internship.jpg) | [<img src="assets/certificates/ai-training.jpg" width="440" alt="Artificial Intelligence Training certificate awarded to Adrees Tak">](assets/certificates/ai-training.jpg) |
+| Issued December 25, 2026 | Issued December 25, 2026 |
+
+[View the announcement on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7543215310959538176/)
+
 ## Tools I use
 
 ![Python, Java, JavaScript, HTML, CSS, Flask, SQLite and Git](https://skillicons.dev/icons?i=python,java,js,html,css,flask,sqlite,git&theme=dark&perline=8)
